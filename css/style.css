@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: Sofia;
+  src: url(../fonts/SofiaSansCondensed-VariableFont_wght.woff2);
+}
+
+@font-face {
+  font-family: Antic;
+  src: url(../fonts/AnticDidone-Regular.woff2);
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  margin: 20px auto;
+}
+
+h1 {
+  font-family: Sofia;
+  font-size: 2rem;
+  text-align: center;
+  margin: 1em auto;
+  padding: 0.5em 0;
+  width: clamp(15ch, 50%, 600px);
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+}
+
+nav {
+  background-color: mediumaquamarine;
+  padding: 0.2em;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  font-family: Antic;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  background-color: mediumaquamarine;
+  height: 3rem;
+  margin: 1rem 0;
+  margin-top: auto;
+  padding: 0.5em;
+  p {
+    color: black;
+    font-family: Antic;
+    font-size: 0.8em;
+    font-weight: 200;
+    line-break: auto;
+  }
+}
+
+img {
+  width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-gap: 1em;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.galleri-item {
+  box-shadow: 2px 2px 3px rgb(107, 106, 106);
+  border: 1px solid black;
+  overflow: hidden;
+}
+
+.gallery img:hover {
+  opacity: 1;
+  filter: brightness(1.6) grayscale(1);
+  transition: all 0.8s;
+  scale: 1.06;
+}
